@@ -13,7 +13,7 @@
 <p align="left">
 📚 I'm a Computer Science student at King's College London. <br>
 ⚽️ I love football! <br>
-🌊 I really enjoy surfing.
+🏋🏽‍♂️ I really enjoy going to the gym.
 </p>
 
 ###
