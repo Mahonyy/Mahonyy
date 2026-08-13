@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Nicolás and I'm a second-year Computer Science BSc student from Spain.</p>
+<p align="left">My name is Nicolás and I'm a final year Computer Science BSc student from Spain.</p>
 
 ###
 
